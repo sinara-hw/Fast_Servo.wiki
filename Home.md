@@ -9,3 +9,6 @@ It is a faster version of Sampler module with much lower latency
    - power supply, PoE, low-speed ADC and DAC with similar performance as in Stabilizer
    - optionally some high-speed connector to mezzanines with routed LVDS + gigabit transceivers
    - SATA?
+
+An artists impression
+![](https://user-images.githubusercontent.com/4325054/65373175-62031200-dc7a-11e9-96c0-b6812da3498e.png)
