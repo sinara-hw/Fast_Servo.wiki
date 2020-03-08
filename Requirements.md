@@ -10,9 +10,11 @@ System requirements:
 DAC subsystem requirements:
 - DAC channel shall have latency + BW suitable for 3MHz closed-loop applications (including latency of loop filter on FPGA)
 - DAC channel shall have fixed +-1V input/output range 
-- DAC channel bandwidth shall be 100 MHz or 125MHz 16bit
+- DAC channel bandwidth shall be 100 MHz or 125MHz 14bit
+- DAC channel shall use AD9117 DAC
 
 ADC channel requirements
 - ADC channel AFE shall be based on [FmcAdc100M14 design ](https://ohwr.org/project/fmc-adc-100m14b4cha/wikis/home)
-- ADC channel shall use [LTC2107 ](https://www.analog.com/media/en/technical-documentation/data-sheets/2107fb.pdf) as an ADC 
+- ADC channel shall use LTC2195 as an ADC
 - ADC channel bandwidth shall be 100 or 125MHz 16bit
+- ADC channel input volatage range should be selecable: +/- 0.1 V or +/- 0.25 V, +/- 1 V, +/- 10 V 
