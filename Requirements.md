@@ -14,7 +14,7 @@ DAC subsystem requirements:
 - DAC channel shall use AD9117 DAC
 
 ADC channel requirements
-- ADC channel AFE shall be based on [FmcAdc100M14 design ](https://ohwr.org/project/fmc-adc-100m14b4cha/wikis/home)
+- ADC channel AFE shall have minimum latency, high bandwidth and selecable volatage input ranges, input protection and input filter
 - ADC channel shall use LTC2195 as an ADC
 - ADC channel bandwidth shall be 100 or 125MHz 16bit
 - ADC channel input volatage range should be selecable: +/- 0.1 V or +/- 0.25 V, +/- 1 V, +/- 10 V 
