@@ -6,6 +6,7 @@ System requirements:
 - FastServo shall support 2x fast ADC channels 
 - FastServo shall support 2x fast DAC channels 
 - FastServo shall support 1 or 2 EEM connectors routed to the FPGA (to be discussed)
+- FastServo shall support Stabilizer mezzanines e.g. Pounder 
 
 DAC subsystem requirements:
 - DAC channel shall have latency + BW suitable for 3MHz closed-loop applications (including latency of loop filter on FPGA)
