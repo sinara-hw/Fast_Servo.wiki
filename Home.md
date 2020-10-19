@@ -1,4 +1,12 @@
-It is a faster version of Sampler module with much lower latency
+# Stabilizer
+
+High-speed, low-latency servo (Stabilizer-compatible) module.  It can be controlled by Kasli or work stand-alone with PoE supply.
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Fast_Servo/releases](https://github.com/sinara-hw/Fast_Servo/releases).
+
+## Overview
+
+It is a faster version of [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) module with much lower latency.
 
    - 100 or 125MHz 16bit ADC. 
    - 100 or 125MHz 16bit DAC. Here we have only parallel busses. Do we need some interpolation?
