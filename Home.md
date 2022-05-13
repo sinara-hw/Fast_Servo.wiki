@@ -18,5 +18,5 @@ It is a faster version of [Stabilizer](https://github.com/sinara-hw/Stabilizer/w
    - optionally some high-speed connector to mezzanines with routed LVDS + gigabit transceivers
    - SATA?
 
-An artists impression
-![](https://user-images.githubusercontent.com/4325054/65373175-62031200-dc7a-11e9-96c0-b6812da3498e.png)
+HW V1.0
+![](https://user-images.githubusercontent.com/4325054/161437233-b051d26c-3730-4d78-8707-891197c2672a.jpg)
